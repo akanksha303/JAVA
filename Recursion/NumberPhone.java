@@ -2,7 +2,7 @@ package Recursion;
 import java.util.ArrayList;
 import java.util.List;
 
-class Solution {
+class NumberofPhone{
     // Map index 0-9 directly to phone keypad letters
     private static final String[] KEYPAD = {
         "",     // 0

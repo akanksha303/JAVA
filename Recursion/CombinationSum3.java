@@ -2,7 +2,7 @@ package Recursion;
 import java.util.ArrayList;
 import java.util.List;
 
-class Solution {
+class combinationSum3{
     public static List<List<Integer>> combinationSum3(int k, int n) {
         List<List<Integer>> res = new ArrayList<>();
         back(k, n, 1, new ArrayList<>(), res);
