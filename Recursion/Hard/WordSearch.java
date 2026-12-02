@@ -1,6 +1,6 @@
 package Recursion.Hard;
 
-import java.util.*;
+
 
 public class WordSearch {
 
@@ -17,7 +17,7 @@ public class WordSearch {
     //Back
     private static boolean dfs(char[][] board , String word, int r, int c, int index){
 
-        if(r<0 || r>=board.length || c<0 || c>board[0].length || board[r][c]!=word.charAt(index)){
+        if(r<0 || r>=board.length || c<0 || c>=board[0].length || board[r][c]!=word.charAt(index)){
             return  false;
         }
 

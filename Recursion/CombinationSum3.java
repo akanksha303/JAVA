@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class combinationSum3{
-    public static List<List<Integer>> combinationSum3(int k, int n) {
+    public static List<List<Integer>> combinat(int k, int n) {
         List<List<Integer>> res = new ArrayList<>();
         back(k, n, 1, new ArrayList<>(), res);
         return res;
@@ -41,7 +41,7 @@ class combinationSum3{
     public static void main(String[] args) {
         int k = 3; // pick 3 numbers
         int n = 7; // target sum 7
-        System.out.println(combinationSum3(k, n)); // [[]]
+        System.out.println(combinat(k, n)); // [[]]
     }
 }
 
