@@ -1,6 +1,5 @@
 package GreedyAlgorithm;
 
-import  java.util.*;
 
 public class Fractional {
     public static int knap(int[] val, int[] wt, int capacity){
