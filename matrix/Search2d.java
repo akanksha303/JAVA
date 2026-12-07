@@ -1,4 +1,4 @@
-package matrix ;
+package Matrix ;
 
 public class Search2d{
     public static boolean search(int[][] nums, int target){

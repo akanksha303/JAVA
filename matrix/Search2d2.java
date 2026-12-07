@@ -1,4 +1,4 @@
-package matrix;
+package Matrix;
 
 public class Search2d2 {
 
@@ -29,7 +29,7 @@ public class Search2d2 {
 
     }
       public static void main(String[] args) {
-        int[][] matrix = {
+        int[][] Matrix = {
             {1,  4,  7, 11, 15},
             {2,  5,  8, 12, 19},
             {3,  6,  9, 16, 22},
@@ -37,8 +37,8 @@ public class Search2d2 {
             {18, 21, 23, 26, 30}
         };
 
-        System.out.println(search(matrix, 5));  // Output: true
-        System.out.println(search(matrix, 20)); // Output: false
+        System.out.println(search(Matrix, 5));  // Output: true
+        System.out.println(search(Matrix, 20)); // Output: false
     }
     
 }

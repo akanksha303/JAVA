@@ -1,4 +1,4 @@
-package matrix;
+package Matrix;
 
 public class FindRow1 {
     public static int number(int[][] mat, int l){

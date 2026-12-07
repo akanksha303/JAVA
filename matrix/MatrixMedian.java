@@ -1,4 +1,4 @@
-package matrix;
+package Matrix;
 
 public class MatrixMedian {
 
@@ -21,17 +21,17 @@ public class MatrixMedian {
         return ans; // Index of first element > target equals count of elements <= target
     }
 
-    public static int median(int[][] matrix) {
-        int rows = matrix.length;
-        int cols = matrix.length;
+    public static int median(int[][] Matrix) {
+        int rows = Matrix.length;
+        int cols = Matrix.length;
 
         // 1. Find global min (in 1st col) and global max (in last col)
         int low = Integer.MAX_VALUE;
         int high = Integer.MIN_VALUE;
 
         for (int i = 0; i < rows; i++) {
-            low = Math.min(low, matrix[i][0]);
-            high = Math.max(high, matrix[i][cols - 1]);
+            low = Math.min(low, Matrix[i][0]);
+            high = Math.max(high, Matrix[i][cols - 1]);
         }
 
         int required = (rows * cols) / 2;
@@ -43,7 +43,7 @@ public class MatrixMedian {
             // Count how many elements across all rows are <= mid
             int count = 0;
             for (int i = 0; i < rows; i++) {
-                count += countSmallEqual(matrix[i], mid);
+                count += countSmallEqual(Matrix[i], mid);
             }
 
             if (count <= required) {
@@ -57,14 +57,14 @@ public class MatrixMedian {
     }
 
     public static void main(String[] args) {
-        int[][] matrix = {
+        int[][] Matrix = {
             {1, 3, 5},
             {2, 6, 9},
             {3, 6, 9}
         };
 
         // Sorted elements: [1, 2, 3, 3, 5, 6, 6, 9, 9] -> Median is 5
-        System.out.println(median(matrix)); // Output: 5
+        System.out.println(median(Matrix)); // Output: 5
     }
 }
 
